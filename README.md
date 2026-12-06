@@ -127,10 +127,10 @@ All numbers are from the dashboard.
 ├── customer_shopping_behaviour_queries.sql
 ├── customer_shopping_behaviour.csv
 ├── project1.pbix
-├── dashboard.pdf
 ├── images/
 │  └── Dashboard.png
 └── README.md
+├── Customer_Shopping_Behavior_Project_Report.pdf
 ```
 
 ## Author
